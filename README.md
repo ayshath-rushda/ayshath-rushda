@@ -7,7 +7,7 @@
 
 - 🔭 I’m currently working on **My skills**
 
-- 🌱 I’m currently learning **bootcamp in Web Dev**
+- 🌱 I’m currently learning **Microservice Architecture**
 
 - 👯 I’m looking to collaborate on **MERN stack Projects**
 
