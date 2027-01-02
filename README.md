@@ -19,7 +19,7 @@
 
 - 📄 Know about my experiences [https://github.com/ayshath-rushda](https://github.com/ayshath-rushda)
 
-- 💻Portfolio(https://ayshath-rushdaportfolio.vercel.app/)
+- 💻Portfolio https://ayshath-rushdaportfolio.vercel.app/
 
   
 <h3 align="left">Connect with me:</h3>
