@@ -5,6 +5,8 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ayshath-rushda" alt="ayshath-rushda" /></a> </p>
 
+- 💻Portfolio https://ayshath-rushdaportfolio.vercel.app/
+
 - 🔭 I’m currently working on **My skills**
 
 - 🌱 I’m currently learning **Microservice Architecture**
@@ -19,7 +21,6 @@
 
 - 📄 Know about my experiences [https://github.com/ayshath-rushda](https://github.com/ayshath-rushda)
 
-- 💻Portfolio https://ayshath-rushdaportfolio.vercel.app/
 
   
 <h3 align="left">Connect with me:</h3>
